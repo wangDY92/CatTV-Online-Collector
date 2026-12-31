@@ -1,49 +1,114 @@
 {
-  "checked_at": "2026-12-31T05:08:40.589856+00:00",
+  "checked_at": "2026-12-31T05:52:14.874462+00:00",
   "source_count": 7,
-  "channel_count": 14252,
-  "sources": [
+  "source_status": [
     {
       "id": "iptv_org_all",
       "name": "iptv-org 全球频道列表",
       "status": "ok",
-      "channels": 11198
+      "channels_in_playlist": 11198,
+      "candidates": 11198,
+      "available": 7590,
+      "published": 7536
     },
     {
       "id": "iptv_org_us",
       "name": "iptv-org 美国频道",
-      "status": "empty",
-      "channels": 0
+      "status": "ok",
+      "channels_in_playlist": 1539,
+      "candidates": 1539,
+      "available": 0,
+      "published": 0
     },
     {
       "id": "iptv_org_cn",
       "name": "iptv-org 中国频道",
-      "status": "empty",
-      "channels": 0
+      "status": "ok",
+      "channels_in_playlist": 161,
+      "candidates": 161,
+      "available": 0,
+      "published": 0
     },
     {
       "id": "iptv_org_news",
       "name": "iptv-org 新闻分类",
-      "status": "empty",
-      "channels": 0
+      "status": "ok",
+      "channels_in_playlist": 1071,
+      "candidates": 1071,
+      "available": 0,
+      "published": 0
     },
     {
       "id": "iptv_org_sports",
       "name": "iptv-org 体育分类",
-      "status": "empty",
-      "channels": 0
+      "status": "ok",
+      "channels_in_playlist": 467,
+      "candidates": 467,
+      "available": 0,
+      "published": 0
     },
     {
       "id": "free_tv",
       "name": "Free-TV 免费公开频道",
       "status": "ok",
-      "channels": 1499
+      "channels_in_playlist": 2194,
+      "candidates": 2194,
+      "available": 692,
+      "published": 658
     },
     {
       "id": "nexonic_verified",
       "name": "Nexonic Verified（近 48 小时检测）",
       "status": "ok",
-      "channels": 1555
+      "channels_in_playlist": 6365,
+      "candidates": 6365,
+      "available": 1502,
+      "published": 1424
     }
-  ]
+  ],
+  "candidate_count": 22995,
+  "unique_url_count": 14252,
+  "available_before_name_dedup": 9784,
+  "channel_count": 9618,
+  "duplicate_url_count": 8743,
+  "duplicate_name_count": 166,
+  "unavailable_count": 4468,
+  "unavailable_reasons": {
+    "http_404": 866,
+    "http_403": 883,
+    "timeout": 858,
+    "sslerror": 249,
+    "http_400": 60,
+    "connectionerror": 355,
+    "http_429": 847,
+    "html_response": 174,
+    "http_502": 16,
+    "http_504": 8,
+    "http_401": 24,
+    "http_503": 56,
+    "http_500": 17,
+    "http_421": 2,
+    "http_410": 3,
+    "http_530": 1,
+    "http_204": 13,
+    "http_567": 5,
+    "http_520": 1,
+    "http_415": 1,
+    "http_451": 13,
+    "http_408": 11,
+    "http_523": 1,
+    "http_424": 2,
+    "http_521": 1,
+    "http_999": 1
+  },
+  "categories": {
+    "央视": 21,
+    "卫视": 0,
+    "地方": 16,
+    "国际": 1919,
+    "新闻": 836,
+    "体育": 300,
+    "其他": 6526
+  },
+  "check_note": "HTTP reachability only; a successful check does not guarantee playable video/audio or authorization."
 }

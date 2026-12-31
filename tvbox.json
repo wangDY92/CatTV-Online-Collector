@@ -1,0 +1,32 @@
+{
+  "作者": "CatTV-Online-Collector V3",
+  "站名": "CatTV 授权影视源",
+  "简介": "标准 TVBox JSON；上游 CMS 直接提供分类、搜索、详情及播放数据。请仅使用有权访问和播放的内容。",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "quantum",
+      "name": "量子资源网",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "modu",
+      "name": "魔都资源网",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 15
+    }
+  ],
+  "lives": [],
+  "parses": []
+}

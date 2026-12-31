@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-31T05:08:39.411581+00:00",
+  "provider_count": 7,
+  "success_count": 7,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "providers": [
+    {
+      "id": "quantum",
+      "name": "量子资源网",
+      "status": "ok",
+      "items": 100
+    },
+    {
+      "id": "modu",
+      "name": "魔都资源网",
+      "status": "ok",
+      "items": 100
+    },
+    {
+      "id": "internet_archive",
+      "name": "Internet Archive（开放档案候选）",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "id": "nasa_video",
+      "name": "NASA Image and Video Library",
+      "status": "ok",
+      "items": 50
+    },
+    {
+      "id": "nexonic_open_media",
+      "name": "Nexonic Open Media（M3U VOD 候选）",
+      "status": "ok",
+      "items": 3761
+    },
+    {
+      "id": "nexonic_vod_movies",
+      "name": "Nexonic Free Movies",
+      "status": "ok",
+      "items": 12715
+    },
+    {
+      "id": "nexonic_vod_series",
+      "name": "Nexonic Free Series",
+      "status": "ok",
+      "items": 1184
+    }
+  ]
+}

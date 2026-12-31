@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-31T05:08:40.589856+00:00",
+  "source_count": 7,
+  "channel_count": 14252,
+  "sources": [
+    {
+      "id": "iptv_org_all",
+      "name": "iptv-org 全球频道列表",
+      "status": "ok",
+      "channels": 11198
+    },
+    {
+      "id": "iptv_org_us",
+      "name": "iptv-org 美国频道",
+      "status": "empty",
+      "channels": 0
+    },
+    {
+      "id": "iptv_org_cn",
+      "name": "iptv-org 中国频道",
+      "status": "empty",
+      "channels": 0
+    },
+    {
+      "id": "iptv_org_news",
+      "name": "iptv-org 新闻分类",
+      "status": "empty",
+      "channels": 0
+    },
+    {
+      "id": "iptv_org_sports",
+      "name": "iptv-org 体育分类",
+      "status": "empty",
+      "channels": 0
+    },
+    {
+      "id": "free_tv",
+      "name": "Free-TV 免费公开频道",
+      "status": "ok",
+      "channels": 1499
+    },
+    {
+      "id": "nexonic_verified",
+      "name": "Nexonic Verified（近 48 小时检测）",
+      "status": "ok",
+      "channels": 1555
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T05:52:14.874462+00:00",
+  "checked_at": "2026-12-31T11:08:24.365296+00:00",
   "source_count": 7,
   "source_status": [
     {
@@ -8,8 +8,8 @@
       "status": "ok",
       "channels_in_playlist": 11198,
       "candidates": 11198,
-      "available": 7590,
-      "published": 7536
+      "available": 7558,
+      "published": 7504
     },
     {
       "id": "iptv_org_us",
@@ -53,43 +53,43 @@
       "status": "ok",
       "channels_in_playlist": 2194,
       "candidates": 2194,
-      "available": 692,
-      "published": 658
+      "available": 678,
+      "published": 643
     },
     {
       "id": "nexonic_verified",
       "name": "Nexonic Verified（近 48 小时检测）",
       "status": "ok",
-      "channels_in_playlist": 6365,
-      "candidates": 6365,
-      "available": 1502,
-      "published": 1424
+      "channels_in_playlist": 6103,
+      "candidates": 6103,
+      "available": 1472,
+      "published": 1396
     }
   ],
-  "candidate_count": 22995,
-  "unique_url_count": 14252,
-  "available_before_name_dedup": 9784,
-  "channel_count": 9618,
-  "duplicate_url_count": 8743,
-  "duplicate_name_count": 166,
-  "unavailable_count": 4468,
+  "candidate_count": 22733,
+  "unique_url_count": 14213,
+  "available_before_name_dedup": 9708,
+  "channel_count": 9543,
+  "duplicate_url_count": 8520,
+  "duplicate_name_count": 165,
+  "unavailable_count": 4505,
   "unavailable_reasons": {
-    "http_404": 866,
-    "http_403": 883,
-    "timeout": 858,
-    "sslerror": 249,
-    "http_400": 60,
-    "connectionerror": 355,
-    "http_429": 847,
-    "html_response": 174,
-    "http_502": 16,
+    "http_404": 832,
+    "http_403": 921,
+    "timeout": 846,
+    "sslerror": 235,
+    "http_400": 59,
+    "connectionerror": 360,
+    "http_429": 866,
+    "html_response": 176,
+    "http_502": 17,
     "http_504": 8,
+    "http_503": 86,
     "http_401": 24,
-    "http_503": 56,
-    "http_500": 17,
     "http_421": 2,
+    "http_500": 19,
     "http_410": 3,
-    "http_530": 1,
+    "http_530": 2,
     "http_204": 13,
     "http_567": 5,
     "http_520": 1,
@@ -104,11 +104,11 @@
   "categories": {
     "央视": 21,
     "卫视": 0,
-    "地方": 16,
-    "国际": 1919,
-    "新闻": 836,
-    "体育": 300,
-    "其他": 6526
+    "地方": 15,
+    "国际": 1878,
+    "新闻": 840,
+    "体育": 297,
+    "其他": 6492
   },
   "check_note": "HTTP reachability only; a successful check does not guarantee playable video/audio or authorization."
 }

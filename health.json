@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T05:43:37.326516+00:00",
+  "checked_at": "2026-12-31T11:00:19.826815+00:00",
   "provider_count": 7,
   "success_count": 7,
   "failed_count": 0,
@@ -39,7 +39,7 @@
       "id": "nexonic_vod_movies",
       "name": "Nexonic Free Movies",
       "status": "ok",
-      "items": 12715
+      "items": 13052
     },
     {
       "id": "nexonic_vod_series",
